@@ -1,0 +1,5 @@
+{
+  "name": "Daily Journal Summarizer",
+  "description": "An AI-powered tool that analyzes your journal entries to summarize your mood, identify key themes, and provide a personalized affirmation for your day.",
+  "requestFramePermissions": []
+}
